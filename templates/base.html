@@ -1,0 +1,106 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio |{{name}}</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">PORTFOLIO<span>.</span></div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero container">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">{{name}}</span></h1>
+            <p>Building digital experiences with precision and modern design.</p>
+            <a href="#" class="btn">Download CV</a>
+        </div>
+        <div class="hero-img">
+            <div class="img-placeholder"></div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+            I am a passionate developer focused on creating clean, user-friendly interfaces. 
+            With a background in modern web technologies, I bridge the gap between complex 
+            functionality and elegant design.
+        </p>
+    </section>
+
+    <section id="education" class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Master of Computer Applications</h3>
+                <p class="location">Andhra University Vizag | 2026 - 2028</p>
+                <p>Focused On Python FullStack And Data Analytics</p>
+            </div>
+            <div class="card">
+                <h3></h3>
+                <p class="location">Bacheloar Of Computer Science|2023-2025</p>
+                <p>Advanced Python, JavaScript, and DSA</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3> A Little Bit Experience in Python FullStack Using Django</h3>
+                    <p class="date">2023 - Present</p>
+                    <p>Leading the UI development for enterprise-level dashboards.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Student and Fresher </h3>
+                    <p class="date">2022 - 2023</p>
+                    <p>Maintained and optimized client websites using HTML/CSS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-wrapper">
+            <form id="contact-form">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div class="socials">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Posi Manikanta Ventrapati. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
